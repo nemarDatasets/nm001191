@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Kojima, Simon": {
+      "orcid": "0000-0002-6509-7363"
+    },
+    "Kanoh, Shin'ichiro": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/MQOVEY",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0303565",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001191",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001191",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Replication Data for: An auditory brain-computer interface based on selective attention to multiple tone streams",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.57 GB (133 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG and EOG recordings from an auditory event-related potential brain-computer interface paradigm built on auditory stream segregation, for 3-class BCI control by selective attention to multiple tone streams. The dataset has 64-channel EEG and 2-channel EOG from 11 participants, 66 recordings in total, sampled at 1000 Hz. It is a BIDS conversion of the Harvard Dataverse replication data for the associated PLOS ONE article.",
+  "methods_description": "64-channel EEG and 2-channel EOG were recorded with Brain Products amplifiers in BrainVision format at 1000 Hz. Participants performed tasks labeled high, low and mid, corresponding to the attended tone stream in an auditory stream segregation ERP paradigm.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "selective attention"
+    },
+    {
+      "term": "auditory stream segregation"
+    },
+    {
+      "term": "electrooculography"
+    }
+  ],
+  "source_hash": "f3dcf6f8436eec3fcf061fd4db29d52820f08e746f80a709b801a60a61e00ba8"
+}
