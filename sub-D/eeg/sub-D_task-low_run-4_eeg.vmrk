@@ -9,7 +9,7 @@ DataFile=sub-D_task-low_run-4_eeg.eeg
 ; <Size in data points>, <Channel number (0 = marker is related to all channels)>
 ; Fields are delimited by commas, some fields might be omitted (empty).
 ; Commas in type or description text are coded as "\1".
-Mk1=New Segment,,1,1,0,19150101145003893961
+Mk1=New Segment,,1,1,0,0
 Mk2=Stimulus,S  1,4559,1,0
 Mk3=Stimulus,S  4,4739,1,0
 Mk4=Stimulus,S 16,4919,1,0
