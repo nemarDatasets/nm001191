@@ -1,12 +1,41 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Replication Data for: An auditory brain-computer interface based on selective attention to multiple tone streams",
+  "description": "This dataset contains 64-channel EEG and 2-channel EOG recordings collected to investigate an auditory event-related potential (ERP) paradigm for a three-class brain-computer interface. The paradigm is based on auditory stream segregation and selective attention to multiple tone streams (high, mid, low). It includes 66 recordings from 11 subject labels, about 5.8 hours of data in total, converted to BIDS from a Harvard Dataverse replication deposit.",
+  "methods_description": "EEG was recorded from 64 channels with 2 additional EOG channels using Brain Products BrainVision equipment at 1000 Hz. Participants performed tasks in which they attended to the high, mid, or low tone stream. The study protocol was approved by the Review Board on Bioengineering Research Ethics of Shibaura Institute of Technology.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Kojima, Simon": {
       "orcid": "0000-0002-6509-7363"
     },
     "Kanoh, Shin'ichiro": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Event-Related Potentials"
+    },
+    {
+      "term": "auditory stream segregation"
+    },
+    {
+      "term": "selective attention"
+    },
+    {
+      "term": "Electrooculography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/MQOVEY",
@@ -29,49 +58,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Replication Data for: An auditory brain-computer interface based on selective attention to multiple tone streams",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.57 GB (133 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG and EOG recordings from an auditory event-related potential brain-computer interface paradigm built on auditory stream segregation, for 3-class BCI control by selective attention to multiple tone streams. The dataset has 64-channel EEG and 2-channel EOG from 11 participants, 66 recordings in total, sampled at 1000 Hz. It is a BIDS conversion of the Harvard Dataverse replication data for the associated PLOS ONE article.",
-  "methods_description": "64-channel EEG and 2-channel EOG were recorded with Brain Products amplifiers in BrainVision format at 1000 Hz. Participants performed tasks labeled high, low and mid, corresponding to the attended tone stream in an auditory stream segregation ERP paradigm.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "selective attention"
-    },
-    {
-      "term": "auditory stream segregation"
-    },
-    {
-      "term": "electrooculography"
-    }
-  ],
-  "source_hash": "f3dcf6f8436eec3fcf061fd4db29d52820f08e746f80a709b801a60a61e00ba8"
+  "source_hash": "118a9ad602954ee31119649b51e861a073c7bfbc9d5624a42e5836bde05b26b5"
 }
