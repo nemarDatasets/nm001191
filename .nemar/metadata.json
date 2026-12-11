@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: An auditory brain-computer interface based on selective attention to multiple tone streams",
-  "description": "EEG dataset supporting an auditory brain-computer interface that uses selective attention to multiple tone streams. An auditory ERP paradigm based on auditory stream segregation was evaluated for 3-class BCI control. The dataset contains 64-channel EEG and 2-channel EOG recordings from 11 participants across three tasks (high, low, mid), totalling about 5.8 hours of data.",
-  "methods_description": "64-channel EEG and 2-channel EOG were recorded with Brain Products BrainVision equipment at a 1000 Hz sampling rate while participants performed an auditory ERP paradigm based on auditory stream segregation, attending to one of three tone streams (high, mid, low).",
+  "description": "This dataset contains 64-channel EEG and 2-channel EOG recordings from 11 participants performing an auditory event-related potential (ERP) paradigm for a three-class brain-computer interface. The paradigm relies on selective attention to multiple tone streams, using auditory stream segregation. It is a BIDS conversion of the replication data deposited in Harvard Dataverse and supports the associated PLOS ONE article.",
+  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products system (64 EEG channels plus 2 EOG channels) while participants attended to one of three tone streams (tasks: high, low, mid). The recordings are stored in BrainVision format, with markers also listed in events.tsv.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,11 +19,12 @@
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "event-related potentials"
+      "term": "Event-Related Potentials, P300",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
     },
     {
       "term": "auditory stream segregation"
@@ -75,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a0de89db4324c43d2efc9dc2093c2a604e8d05ad28e9842eb7269b19b089f6bf"
+  "source_hash": "037db606f02f25d4dae0dda414cabdf41cf165600aa25911954d154c0f3007bb"
 }
