@@ -10,7 +10,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.7910/DVN/MQOVEY",
-      "URL": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/MQOVEY"
+      "URL": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/MQOVEY",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -18,8 +19,8 @@
     "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/MQOVEY"
   ],
   "EthicsApprovals": [
-    "This study protocol was approved by the Review Board on Bioengineering Research Ethics of Shibaura Institute of Technology and was conducted in accordance with the Declaration of Helsinki. (https://doi.org/10.1371/journal.pone.0303565)"
+    "This study protocol was approved by the Review Board on Bioengineering Research Ethics of Shibaura Institute of Technology and was conducted in accordance with the Declaration of Helsinki."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
