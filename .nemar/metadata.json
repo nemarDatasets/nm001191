@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: An auditory brain-computer interface based on selective attention to multiple tone streams",
-  "description": "This dataset contains 64-channel EEG and 2-channel EOG recordings from 11 participants performing an auditory event-related potential (ERP) paradigm for a three-class brain-computer interface. The paradigm is based on auditory stream segregation and selective attention to multiple tone streams (high, mid and low). The data are a BIDS conversion of the Harvard Dataverse replication data for the associated PLOS ONE article.",
-  "methods_description": "EEG was recorded with a Brain Products system (64 EEG channels plus 2 EOG channels) at 1000 Hz while participants attended to one of three tone streams (high, mid, low) in an auditory ERP paradigm. In total there are 66 recordings, about 5.8 hours of data.",
+  "description": "This dataset contains 64-channel EEG and 2-channel EOG recordings from 11 participants performing an auditory event-related potential (ERP) paradigm for a three-class brain-computer interface (BCI). The paradigm is based on auditory stream segregation and selective attention to multiple tone streams (high, mid, low). The data is a BIDS conversion of the original Harvard Dataverse replication deposit.",
+  "methods_description": "EEG (64 channels) and EOG (2 channels) were recorded with a Brain Products system at 1000 Hz while participants selectively attended to one of several tone streams in an auditory ERP paradigm. The study protocol was approved by the Review Board on Bioengineering Research Ethics of Shibaura Institute of Technology.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,11 +19,12 @@
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "auditory event-related potentials"
+      "term": "Event-Related Potentials, P300",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
     },
     {
       "term": "auditory stream segregation"
@@ -32,7 +33,7 @@
       "term": "selective attention"
     },
     {
-      "term": "electrooculography"
+      "term": "auditory BCI"
     }
   ],
   "related_identifiers": [
@@ -75,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5fdbbe0cb2b80485fb611efc1e793c9f5a5fceabae9f41c00c2eaa1ec39b3f47"
+  "source_hash": "726a54a0dd48cb1379d3af8dabf489466c323b53f62f615c25ba9c85306fc5de"
 }
